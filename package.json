@@ -1,0 +1,17 @@
+{
+    "name": "@3f-vault/monorepo",
+    "author": "Aryan Godara",
+    "license": "MIT",
+    "version": "0.1.0",
+    "workspaces": ["apps/*", "packages/*"],
+    "private": true,
+    "scripts": {
+        "help": "make help"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^1.9.3",
+        "typescript": "^5.6.2"
+    },
+    "dependencies": {},
+    "trustedDependencies": ["@biomejs/biome"]
+}
